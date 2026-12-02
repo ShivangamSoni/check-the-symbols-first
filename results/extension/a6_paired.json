@@ -1,0 +1,78 @@
+{
+ "n_verified_a6": 73,
+ "A1": {
+  "n": 44,
+  "kappa_metmeme": 0.40909090909090906,
+  "ci_metmeme": [
+   0.13991769547325095,
+   0.6363823805060919
+  ],
+  "kappa_memotion": -0.045454545454545414,
+  "ci_memotion": [
+   -0.23948183263002126,
+   0.16808776844070955
+  ],
+  "diff": 0.4545454545454545,
+  "diff_ci": [
+   0.13058463606926546,
+   0.7782520525805892
+  ],
+  "n_negative": {
+   "annotator": 22,
+   "metmeme": 25,
+   "memotion": 7
+  },
+  "bootstrap_used": 1000,
+  "conclusion_allowed": true
+ },
+ "A2": {
+  "n": 36,
+  "kappa_metmeme": 0.43925233644859807,
+  "ci_metmeme": [
+   0.1118238304093568,
+   0.7169811320754718
+  ],
+  "kappa_memotion": -0.1499999999999999,
+  "ci_memotion": [
+   -0.4054265202702703,
+   0.06438686901477025
+  ],
+  "diff": 0.589252336448598,
+  "diff_ci": [
+   0.18371259228641146,
+   0.9851981267312454
+  ],
+  "n_negative": {
+   "annotator": 21,
+   "metmeme": 19,
+   "memotion": 6
+  },
+  "bootstrap_used": 1000,
+  "conclusion_allowed": true
+ },
+ "agreed": {
+  "n": 30,
+  "kappa_metmeme": 0.5374449339207048,
+  "ci_metmeme": [
+   0.22535211267605626,
+   0.801762114537445
+  ],
+  "kappa_memotion": -0.10204081632653073,
+  "ci_memotion": [
+   -0.3889767932489453,
+   0.13805418719211807
+  ],
+  "diff": 0.6394857502472355,
+  "diff_ci": [
+   0.2167128243807008,
+   1.0742346746545217
+  ],
+  "n_negative": {
+   "annotator": 17,
+   "metmeme": 14,
+   "memotion": 5
+  },
+  "bootstrap_used": 1000,
+  "conclusion_allowed": true
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "dataset": "mmsd",
+ "n_audit": 19816,
+ "grounded_stats": {
+  "n_candidates": 144,
+  "pass_count_av": 56,
+  "pass_bh": 55,
+  "pass_stability": 55,
+  "after_redundancy": 33,
+  "after_cap": 8,
+  "min_av": 0.08
+ },
+ "fallback_used": false,
+ "n_grounded_rules": 8,
+ "label_label_stats": {},
+ "n_label_label_rules": 0,
+ "chance_eval": {
+  "split": "test",
+  "n": 2409,
+  "mean": 49.880343017460895,
+  "sd": 1.0021184109740155
+ },
+ "auc": [
+  {
+   "label": "y_sar",
+   "predicate": "txt_irony",
+   "auc": 0.6336471723335031,
+   "ci": [
+    0.625107472721922,
+    0.6407741840014922
+   ],
+   "n": 19816
+  },
+  {
+   "label": "y_sar",
+   "predicate": "mis",
+   "auc": 0.5759132837791092,
+   "ci": [
+    0.5677802381527283,
+    0.5837993651328848
+   ],
+   "n": 19816
+  }
+ ],
+ "vlm_auc": [
+  {
+   "label": "y_sar",
+   "score": "sarcastic_yes",
+   "auc": 0.7533526291078493,
+   "ci": [
+    0.7345389369962328,
+    0.7724031246666038
+   ],
+   "n": 2409
+  }
+ ],
+ "mismatch": [
+  {
+   "label": "y_sar",
+   "n_mis": 1058,
+   "rate_mis": 0.6512287334593573,
+   "wilson": [
+    0.6220111809597625,
+    0.6793520756012842
+   ],
+   "base_rate": 0.4832458619297537,
+   "rate_no_mis": 0.4737711909585244,
+   "upper_minus_base_points": 19.610621367153048
+  }
+ ]
+}

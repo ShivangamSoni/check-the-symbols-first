@@ -1,0 +1,68 @@
+{
+ "rules": [
+  {
+   "rule_id": "M1",
+   "family": "F3",
+   "antecedent": [
+    "mis"
+   ],
+   "consequent": {
+    "label": "sar",
+    "negated": false
+   },
+   "count": 168,
+   "soft_count": 789.7791476171496,
+   "support": 0.13289233511982998,
+   "confidence": 0.7678768762795577,
+   "base_rate": 0.7792360760558641,
+   "added_value": -0.011359199776306395,
+   "lift": 0.9854226464542023,
+   "binary_confidence": 0.7261904761904762,
+   "weight": 0.0,
+   "reading": "mis -> sar"
+  },
+  {
+   "rule_id": "M2",
+   "family": "F3",
+   "antecedent": [
+    "mis",
+    "txt_irony"
+   ],
+   "consequent": {
+    "label": "sar",
+    "negated": false
+   },
+   "count": 10,
+   "soft_count": 229.87685241057727,
+   "support": 0.03868027131256559,
+   "confidence": 0.7788428881658876,
+   "base_rate": 0.7792360760558641,
+   "added_value": -0.00039318788997644294,
+   "lift": 0.9994954187799331,
+   "binary_confidence": 0.9,
+   "weight": 0.0,
+   "reading": "mis AND txt_irony -> sar"
+  },
+  {
+   "rule_id": "M3",
+   "family": "F3",
+   "antecedent": [
+    "mis"
+   ],
+   "consequent": {
+    "label": "mot",
+    "negated": true
+   },
+   "count": 168,
+   "soft_count": 789.7791476171496,
+   "support": 0.13289233511982998,
+   "confidence": 0.6468482184469299,
+   "base_rate": 0.6471479050984351,
+   "added_value": -0.00029968665150525986,
+   "lift": 0.9995369116562933,
+   "binary_confidence": 0.6488095238095238,
+   "weight": 0.0,
+   "reading": "mis -> NOT mot"
+  }
+ ]
+}

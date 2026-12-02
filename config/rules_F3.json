@@ -1,0 +1,8 @@
+{
+  "note": "Theory-driven mismatch rules, chosen before seeing any data. Confidences are estimated on the training split only.",
+  "rules": [
+    {"rule_id": "M1", "family": "F3", "antecedent": ["mis"], "consequent": {"label": "sarcasm", "negated": false}},
+    {"rule_id": "M2", "family": "F3", "antecedent": ["mis", "txt_irony"], "consequent": {"label": "sarcasm", "negated": false}},
+    {"rule_id": "M3", "family": "F3", "antecedent": ["mis"], "consequent": {"label": "motivational", "negated": true}}
+  ]
+}

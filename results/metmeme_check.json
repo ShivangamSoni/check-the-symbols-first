@@ -1,0 +1,68 @@
+{
+ "n": 3994,
+ "category_counts": {
+  "happiness": 1049,
+  "hate": 697,
+  "love": 693,
+  "sorrow": 583,
+  "anger": 556,
+  "surprise": 293,
+  "fear": 123
+ },
+ "met": {
+  "txt_joy->happiness": 0.584905504636156,
+  "txt_anger->anger": 0.646842473665047,
+  "txt_sadness->sorrow": 0.603892009154119,
+  "txt_fear->fear": 0.6107264146782517,
+  "txt_disgust->hate": 0.5456244949432314,
+  "txt_surprise->surprise": 0.6767071532184364,
+  "txt_pos->positive(happiness|love)": 0.6870685682123607,
+  "txt_neg->negative(anger|sorrow|fear|hate)": 0.6691969151387223,
+  "img_pos->positive": 0.6840582322028333,
+  "img_neg->negative": 0.6781363153491791,
+  "txt_neg->offensive(>=1)": 0.6261222869198455,
+  "txt_anger->offensive(>=1)": 0.5694277653186718
+ },
+ "memotion": {
+  "txt_pos->positive sentiment": 0.5183220203328527,
+  "txt_neg->negative sentiment": 0.5269469993292277,
+  "img_pos->positive sentiment": 0.5179300052448834,
+  "img_neg->negative sentiment": 0.5384139617245749,
+  "txt_irony->sarcasm": 0.5084057070326695,
+  "txt_neg->offensive": 0.5173220878887392,
+  "txt_anger->offensive": 0.5100654924416849,
+  "txt_joy->humour": 0.5228178447065917,
+  "txt_pos->motivational": 0.5227478722420237,
+  "mis->sarcasm": 0.4805562065823638
+ },
+ "met_ci": {
+  "txt_joy->happiness": [
+   0.5643240320937183,
+   0.607997090522681
+  ],
+  "txt_anger->anger": [
+   0.6200627235294949,
+   0.6721544648805574
+  ],
+  "txt_sadness->sorrow": [
+   0.5756937692858832,
+   0.6278083692126598
+  ],
+  "txt_pos->positive(happiness|love)": [
+   0.669927157837147,
+   0.702847541078969
+  ],
+  "txt_neg->negative(anger|sorrow|fear|hate)": [
+   0.6528122380606471,
+   0.687505650889706
+  ],
+  "img_pos->positive": [
+   0.6673906554615091,
+   0.699264274924955
+  ],
+  "img_neg->negative": [
+   0.663007288402844,
+   0.694070608753852
+  ]
+ }
+}

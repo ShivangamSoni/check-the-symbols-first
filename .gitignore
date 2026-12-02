@@ -1,0 +1,14 @@
+datasets/
+data/
+figures/
+results/preds/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+annotation/pair_check/*.html
+results/extension/pair_check*/*.png
+results/vlm/shards/
+*.npz
+*.npy

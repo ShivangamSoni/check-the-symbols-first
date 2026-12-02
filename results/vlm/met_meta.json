@@ -1,0 +1,8 @@
+{
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "quantisation": "4-bit NF4, fp16 compute",
+ "max_pixels": 200704,
+ "n_items": 3994,
+ "seconds": 2969.2448632717133,
+ "peak_vram_gib": 6.2763752937316895
+}

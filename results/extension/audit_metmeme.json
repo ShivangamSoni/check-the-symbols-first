@@ -1,0 +1,156 @@
+{
+ "dataset": "metmeme",
+ "n_audit": 2795,
+ "grounded_stats": {
+  "n_candidates": 432,
+  "pass_count_av": 101,
+  "pass_bh": 74,
+  "pass_stability": 74,
+  "after_redundancy": 38,
+  "after_cap": 19,
+  "min_av": 0.08
+ },
+ "fallback_used": false,
+ "n_grounded_rules": 19,
+ "label_label_stats": {
+  "n_candidates": 16,
+  "pass_count_av": 8,
+  "pass_bh": 8,
+  "pass_stability": 8,
+  "after_redundancy": 8,
+  "after_cap": 8,
+  "min_av": 0.08
+ },
+ "n_label_label_rules": 8,
+ "chance_eval": {
+  "split": "test",
+  "n": 600,
+  "mean": 49.94057517525367,
+  "sd": 1.1471658947564456
+ },
+ "auc": [
+  {
+   "label": "y_pos",
+   "predicate": "txt_pos",
+   "auc": 0.6702430947393844,
+   "ci": [
+    0.6504764477511311,
+    0.689549415818215
+   ],
+   "n": 2795
+  },
+  {
+   "label": "y_pos",
+   "predicate": "img_pos",
+   "auc": 0.6783606538604081,
+   "ci": [
+    0.6577820714906968,
+    0.6996323513735735
+   ],
+   "n": 2795
+  },
+  {
+   "label": "y_neg",
+   "predicate": "txt_neg",
+   "auc": 0.6674288430490334,
+   "ci": [
+    0.6466735270095884,
+    0.6871778263363079
+   ],
+   "n": 2795
+  },
+  {
+   "label": "y_neg",
+   "predicate": "img_neg",
+   "auc": 0.6734322625984478,
+   "ci": [
+    0.6541472580410523,
+    0.6926082700821499
+   ],
+   "n": 2795
+  },
+  {
+   "label": "y_off",
+   "predicate": "txt_anger",
+   "auc": 0.5570039635093275,
+   "ci": [
+    0.5335275474442355,
+    0.5837276984487894
+   ],
+   "n": 2795
+  }
+ ],
+ "vlm_auc": [
+  {
+   "label": "y_pos",
+   "score": "overall_pos",
+   "auc": 0.7412481162298903,
+   "ci": [
+    0.72543693645005,
+    0.755549769852277
+   ],
+   "n": 3994
+  },
+  {
+   "label": "y_pos",
+   "score": "caption_pos",
+   "auc": 0.7439333170871969,
+   "ci": [
+    0.7289816758303699,
+    0.7590006312510059
+   ],
+   "n": 3994
+  },
+  {
+   "label": "y_pos",
+   "score": "image_pos",
+   "auc": 0.7644549404229026,
+   "ci": [
+    0.7488835119470398,
+    0.7786363595014149
+   ],
+   "n": 3994
+  },
+  {
+   "label": "y_neg",
+   "score": "overall_neg",
+   "auc": 0.7300494285180349,
+   "ci": [
+    0.7143101242756069,
+    0.7449295163499835
+   ],
+   "n": 3994
+  },
+  {
+   "label": "y_neg",
+   "score": "caption_neg",
+   "auc": 0.73230048926833,
+   "ci": [
+    0.7165702760354353,
+    0.747784022093696
+   ],
+   "n": 3994
+  },
+  {
+   "label": "y_neg",
+   "score": "image_neg",
+   "auc": 0.7424300118021404,
+   "ci": [
+    0.7270867436128043,
+    0.7565837088850048
+   ],
+   "n": 3994
+  },
+  {
+   "label": "y_off",
+   "score": "overall_neg",
+   "auc": 0.6734424762234833,
+   "ci": [
+    0.6563498947135727,
+    0.6910824721142886
+   ],
+   "n": 3994
+  }
+ ],
+ "mismatch": []
+}

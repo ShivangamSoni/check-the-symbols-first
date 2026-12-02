@@ -1,0 +1,101 @@
+{
+ "dataset": "hateful",
+ "n_audit": 8500,
+ "grounded_stats": {
+  "n_candidates": 144,
+  "pass_count_av": 24,
+  "pass_bh": 22,
+  "pass_stability": 22,
+  "after_redundancy": 11,
+  "after_cap": 8,
+  "min_av": 0.08
+ },
+ "fallback_used": false,
+ "n_grounded_rules": 8,
+ "label_label_stats": {},
+ "n_label_label_rules": 0,
+ "chance_eval": {
+  "split": "dev",
+  "n": 500,
+  "mean": 49.052909453599135,
+  "sd": 2.195100575949832
+ },
+ "auc": [
+  {
+   "label": "y_hate",
+   "predicate": "txt_neg",
+   "auc": 0.587197172507144,
+   "ci": [
+    0.5741111557627069,
+    0.5992442639311633
+   ],
+   "n": 8500
+  },
+  {
+   "label": "y_hate",
+   "predicate": "img_neg",
+   "auc": 0.5689614979696195,
+   "ci": [
+    0.5567242724198084,
+    0.5817694668300761
+   ],
+   "n": 8500
+  },
+  {
+   "label": "y_hate",
+   "predicate": "txt_anger",
+   "auc": 0.5494364566100165,
+   "ci": [
+    0.5370789629899755,
+    0.5626412860579246
+   ],
+   "n": 8500
+  },
+  {
+   "label": "y_hate",
+   "predicate": "txt_disgust",
+   "auc": 0.5406905399308166,
+   "ci": [
+    0.5283664764283069,
+    0.5529473876834162
+   ],
+   "n": 8500
+  }
+ ],
+ "vlm_auc": [
+  {
+   "label": "y_hate",
+   "score": "overall_neg",
+   "auc": 0.657888,
+   "ci": [
+    0.6136004109524245,
+    0.7041624473837652
+   ],
+   "n": 500
+  },
+  {
+   "label": "y_hate",
+   "score": "image_neg",
+   "auc": 0.601552,
+   "ci": [
+    0.5541554351076683,
+    0.649097423478869
+   ],
+   "n": 500
+  }
+ ],
+ "mismatch": [
+  {
+   "label": "y_hate",
+   "n_mis": 220,
+   "rate_mis": 0.38636363636363635,
+   "wilson": [
+    0.32449710401115284,
+    0.4521305133663983
+   ],
+   "base_rate": 0.3588235294117647,
+   "rate_no_mis": 0.3580917874396135,
+   "upper_minus_base_points": 9.33069839546336
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+# Zero-shot VLM recogniser prompts.
+# Model: Qwen/Qwen2.5-VL-7B-Instruct, 4-bit NF4 (bitsandbytes), fp16 compute, max_pixels = 448*448.
+# Scoring, not generation: the user turn ends at "Answer:", and the score is the next-token probability of each
+# option's first token (summed over the lower-case and capitalised spellings, with and without a leading space),
+# renormalised over the options. No system prompt beyond the model's default chat template.
+model: Qwen/Qwen2.5-VL-7B-Instruct
+fallback_model: Qwen/Qwen2.5-VL-3B-Instruct
+max_pixels: 200704          # 448 * 448
+min_pixels: 3136            # 56 * 56
+questions:
+  caption:
+    text: "What feeling do the words in this meme express, read literally? Choose one of: positive, neutral, negative.\nAnswer:"
+    options: [positive, neutral, negative]
+    scores: {caption_pos: positive, caption_neg: negative}
+  image:
+    text: "Ignoring the words, what feeling does the picture show? Choose one of: positive, neutral, negative.\nAnswer:"
+    options: [positive, neutral, negative]
+    scores: {image_pos: positive, image_neg: negative}
+  overall:
+    text: "What feeling does this meme convey overall? Choose one of: positive, neutral, negative.\nAnswer:"
+    options: [positive, neutral, negative]
+    scores: {overall_pos: positive, overall_neg: negative}
+  sarcastic:
+    text: "Is this meme sarcastic? Choose one of: yes, no.\nAnswer:"
+    options: ["yes", "no"]
+    scores: {sarcastic_yes: "yes"}
+runs:   # in this order
+  - {name: m1test, source: memotion1_test, n: 1878, out: results/vlm/vlm_scores_m1test.csv}
+  - {name: met, source: metmeme_english, n: 3994, out: results/vlm/vlm_scores_met.csv}
+  - {name: m2, source: memotion2_random, n: 2000, seed: 2029, out: results/vlm/vlm_scores_m2.csv, optional: true}

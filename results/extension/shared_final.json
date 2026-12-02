@@ -1,0 +1,260 @@
+{
+ "matching": {
+  "n_candidate_pairs": 3380,
+  "n_met_with_candidate": 3210,
+  "n_met_accepted_text": 2704,
+  "dropped_tie_met": 41,
+  "dropped_tie_memotion": 2,
+  "n_verified": 2657,
+  "n_met_rejected_by_text_only": 506,
+  "memotion_split": {
+   "train": 2265,
+   "val": 386,
+   "test": 3,
+   "m2_train": 3
+  },
+  "met_split": {
+   "train": 1863,
+   "test": 414,
+   "val": 380
+  }
+ },
+ "n_pairs": 2657,
+ "base_rates": {
+  "MET-Meme": {
+   "pos": 0.408,
+   "neg": 0.5043,
+   "off": 0.2559
+  },
+  "Memotion": {
+   "pos": 0.589,
+   "neg": 0.09,
+   "off": 0.6176
+  }
+ },
+ "sentiment_kappa": {
+  "kappa": 0.040088083679495456,
+  "ci": [
+   0.010942132824553686,
+   0.06769263998092749
+  ],
+  "n": 1644
+ },
+ "sentiment_exclusions": {
+  "met_surprise": 233,
+  "memotion_neutral": 853,
+  "either": 1013
+ },
+ "sentiment_2x2_met_rows": {
+  "neg": {
+   "neg": 135,
+   "pos": 759
+  },
+  "pos": {
+   "neg": 81,
+   "pos": 669
+  }
+ },
+ "share_memotion_pos_given_met": {
+  "pos": 0.6171586715867159,
+  "neg": 0.5664179104477612
+ },
+ "offensive_kappa": {
+  "kappa": 0.01488486931967059,
+  "ci": [
+   -0.013720304481358558,
+   0.04345600605163
+  ],
+  "n": 2657
+ },
+ "auc": {
+  "caption positive": {
+   "auc_met": 0.6819803393520266,
+   "ci_met": [
+    0.6613481573595769,
+    0.7028174247625736
+   ],
+   "auc_memotion": 0.5239125092160236,
+   "ci_memotion": [
+    0.5026665412949503,
+    0.5468234346954041
+   ],
+   "diff": 0.158067830136003,
+   "diff_ci": [
+    0.12905514947018207,
+    0.1842849525512174
+   ],
+   "n": 2657
+  },
+  "image positive": {
+   "auc_met": 0.6795098561284405,
+   "ci_met": [
+    0.6576505099638336,
+    0.6995957115424797
+   ],
+   "auc_memotion": 0.5208873129000925,
+   "ci_memotion": [
+    0.4990803001975845,
+    0.5431562777126802
+   ],
+   "diff": 0.158622543228348,
+   "diff_ci": [
+    0.12998653263998608,
+    0.18870142655136263
+   ],
+   "n": 2657
+  },
+  "caption negative": {
+   "auc_met": 0.6698268339396412,
+   "ci_met": [
+    0.6487384617475312,
+    0.6895585425436842
+   ],
+   "auc_memotion": 0.5223948005025073,
+   "ci_memotion": [
+    0.4847499698985709,
+    0.5609515334688709
+   ],
+   "diff": 0.14743203343713385,
+   "diff_ci": [
+    0.10374642261484328,
+    0.18735140544350268
+   ],
+   "n": 2657
+  },
+  "image negative": {
+   "auc_met": 0.6655798456464828,
+   "ci_met": [
+    0.6446508739181237,
+    0.6872428848151045
+   ],
+   "auc_memotion": 0.5324579253921946,
+   "ci_memotion": [
+    0.4919311704925052,
+    0.5709844548550865
+   ],
+   "diff": 0.13312192025428815,
+   "diff_ci": [
+    0.0894967410969838,
+    0.17705464179920136
+   ],
+   "n": 2657
+  },
+  "caption anger": {
+   "auc_met": 0.5704045047457527,
+   "ci_met": [
+    0.5465037587816864,
+    0.5937105588163605
+   ],
+   "auc_memotion": 0.5180512170896371,
+   "ci_memotion": [
+    0.49676961951041954,
+    0.5400601446150365
+   ],
+   "diff": 0.05235328765611558,
+   "diff_ci": [
+    0.016749717636778193,
+    0.08224985478959863
+   ],
+   "n": 2657
+  },
+  "VLM positive": {
+   "auc_met": 0.7230818493817487,
+   "ci_met": [
+    0.703610200838555,
+    0.7419537113477284
+   ],
+   "auc_memotion": 0.512488150826809,
+   "ci_memotion": [
+    0.4907428996106665,
+    0.5357142446092695
+   ],
+   "diff": 0.2105936985549397,
+   "diff_ci": [
+    0.18170450179814224,
+    0.23944948891726484
+   ],
+   "n": 2657
+  },
+  "VLM negative": {
+   "auc_met": 0.7107645145570552,
+   "ci_met": [
+    0.691149464243379,
+    0.7299094667024072
+   ],
+   "auc_memotion": 0.5452135483178808,
+   "ci_memotion": [
+    0.5071114557646955,
+    0.5816539964745427
+   ],
+   "diff": 0.16555096623917442,
+   "diff_ci": [
+    0.12268148254244776,
+    0.2090388917200474
+   ],
+   "n": 2657
+  }
+ },
+ "rules": {
+  "met_predicates / MET-Meme labels": {
+   "kept": {
+    "pos": 8,
+    "neg": 8,
+    "off": 7
+   },
+   "total": 23,
+   "fallback_used": false,
+   "largest_candidate_av": {
+    "pos": 0.3777,
+    "neg": 0.3377,
+    "off": 0.1651
+   }
+  },
+  "met_predicates / Memotion labels": {
+   "kept": {
+    "pos": 0,
+    "neg": 0,
+    "off": 0
+   },
+   "total": 0,
+   "fallback_used": true,
+   "largest_candidate_av": {
+    "pos": 0.1529,
+    "neg": 0.0919,
+    "off": 0.1145
+   }
+  },
+  "memotion_predicates / MET-Meme labels": {
+   "kept": {
+    "pos": 8,
+    "neg": 8,
+    "off": 8
+   },
+   "total": 24,
+   "fallback_used": false,
+   "largest_candidate_av": {
+    "pos": 0.3875,
+    "neg": 0.3452,
+    "off": 0.1789
+   }
+  },
+  "memotion_predicates / Memotion labels": {
+   "kept": {
+    "pos": 0,
+    "neg": 0,
+    "off": 0
+   },
+   "total": 0,
+   "fallback_used": true,
+   "largest_candidate_av": {
+    "pos": 0.214,
+    "neg": 0.0799,
+    "off": 0.1801
+   }
+  }
+ },
+ "free_a6": {
+  "n_annotated_items_in_pairs": 1,
+  "note": "no analysis if n < 30"
+ }
+}

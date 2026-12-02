@@ -1,0 +1,13 @@
+{
+ "rules": [],
+ "stats": {
+  "n_candidates": 432,
+  "pass_count_av": 35,
+  "pass_bh": 0,
+  "pass_stability": 0,
+  "after_redundancy": 0,
+  "after_cap": 0,
+  "min_av": 0.05
+ },
+ "fallback_used": true
+}

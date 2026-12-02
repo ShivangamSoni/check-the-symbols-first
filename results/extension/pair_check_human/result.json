@@ -1,0 +1,23 @@
+{
+ "accepted": {
+  "n": 50,
+  "same": 50,
+  "different": 0,
+  "cant_tell": 0,
+  "not_same_pairs": []
+ },
+ "rejected": {
+  "n": 30,
+  "same": 29,
+  "different": 1,
+  "cant_tell": 0,
+  "not_same_pairs": [
+   {
+    "pair_id": "P30",
+    "sample_id": "met_750",
+    "memotion_id": "m2tr_3804",
+    "answer": "different"
+   }
+  ]
+ }
+}

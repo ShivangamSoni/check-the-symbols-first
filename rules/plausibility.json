@@ -1,0 +1,74 @@
+{
+ "X01": {
+  "plausible": true,
+  "reading": "ironic, surprised caption -> humorous"
+ },
+ "X02": {
+  "plausible": true,
+  "reading": "surprised caption -> humorous"
+ },
+ "X03": {
+  "plausible": true,
+  "reading": "ironic, positive caption -> humorous"
+ },
+ "X04": {
+  "plausible": false,
+  "reading": "no clear reading"
+ },
+ "X05": {
+  "plausible": true,
+  "reading": "cheerful picture -> sincere, not sarcastic"
+ },
+ "X06": {
+  "plausible": true,
+  "reading": "positive caption -> sincere, not sarcastic"
+ },
+ "X07": {
+  "plausible": true,
+  "reading": "joyful caption on a text-heavy meme -> not offensive"
+ },
+ "X08": {
+  "plausible": true,
+  "reading": "joyful caption and cheerful picture -> not offensive"
+ },
+ "X09": {
+  "plausible": true,
+  "reading": "joyful caption, neutral picture -> not offensive"
+ },
+ "X10": {
+  "plausible": false,
+  "reading": "no clear reading"
+ },
+ "X11": {
+  "plausible": true,
+  "reading": "cheerful picture -> not offensive"
+ },
+ "X12": {
+  "plausible": true,
+  "reading": "ironic, negative caption -> not motivational"
+ },
+ "X13": {
+  "plausible": true,
+  "reading": "ironic, disgusted caption -> not motivational"
+ },
+ "X14": {
+  "plausible": true,
+  "reading": "negative, disgusted caption -> not motivational"
+ },
+ "X15": {
+  "plausible": true,
+  "reading": "disgusted caption -> not motivational"
+ },
+ "X16": {
+  "plausible": true,
+  "reading": "positive caption -> motivational"
+ },
+ "X17": {
+  "plausible": true,
+  "reading": "negative caption -> not motivational"
+ },
+ "X18": {
+  "plausible": true,
+  "reading": "neutral, quote-style picture -> motivational"
+ }
+}

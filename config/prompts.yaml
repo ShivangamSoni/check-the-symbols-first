@@ -1,0 +1,12 @@
+# CLIP zero-shot prompt sets.
+# Never tuned on labels. Five prompts per class; class text embedding = mean of the
+# L2-normalised prompt embeddings, re-normalised.
+valence:
+  positive: ["a happy photo", "a cheerful picture", "people smiling", "an uplifting scene", "a joyful moment"]
+  negative: ["a sad photo", "an angry picture", "people crying or upset", "a disturbing scene", "a gloomy moment"]
+  neutral:  ["an ordinary photo", "a plain picture", "an everyday object", "a neutral scene", "a screenshot"]
+texty:
+  # img_texty = P("mostly text") under a 2-way softmax
+  text:    ["an image that is mostly text"]
+  picture: ["an image that is mostly a picture"]
+logit_scale: 100.0   # CLIP's own learned scale (openai ViT-L/14)

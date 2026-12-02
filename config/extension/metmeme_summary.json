@@ -1,0 +1,35 @@
+{
+ "n": 3994,
+ "split_sizes": {
+  "train": 2795,
+  "test": 600,
+  "val": 599
+ },
+ "rates": {
+  "train": {
+   "y_pos": 0.4361,
+   "y_neg": 0.4905,
+   "y_off": 0.2476
+  },
+  "val": {
+   "y_pos": 0.4357,
+   "y_neg": 0.4908,
+   "y_off": 0.2471
+  },
+  "test": {
+   "y_pos": 0.4367,
+   "y_neg": 0.49,
+   "y_off": 0.2483
+  }
+ },
+ "surprise_n": 293,
+ "empty_captions": 57,
+ "memotion_near_duplicates": 3210,
+ "memotion_near_duplicates_by_dataset": {
+  "m1": 3200,
+  "m2": 10
+ },
+ "seen_by_annotators": 9,
+ "seen_by_annotators_in_test": 0,
+ "a6_pool": 600
+}
