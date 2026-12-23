@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper below.
+title: "Check the Symbols First: Affect Rules and Label Validity in Meme Benchmarks"
+type: software
+license: MIT
+repository-code: "https://github.com/ShivangamSoni/check-the-symbols-first"
+authors:
+  - family-names: Soni
+    given-names: Shivangam
+    affiliation: Jaypee University of Information Technology
+    orcid: "https://orcid.org/0009-0002-3449-817X"
+  - family-names: Sood
+    given-names: Ashima
+    affiliation: Ulster University
+  - family-names: Sharma
+    given-names: Sahil
+    affiliation: Ulster University
+    orcid: "https://orcid.org/0000-0002-3187-4929"
+  - family-names: Kanwar
+    given-names: Kushal
+    affiliation: Jaypee University of Information Technology
+    orcid: "https://orcid.org/0000-0002-4822-7795"
+preferred-citation:
+  type: conference-paper
+  title: "Check the Symbols First: Affect Rules and Label Validity in Meme Benchmarks"
+  year: 2027
+  collection-title: "Proceedings of the 19th International Conference on Agents and Artificial Intelligence (ICAART 2027)"
+  authors:
+    - family-names: Soni
+      given-names: Shivangam
+      affiliation: Jaypee University of Information Technology
+      orcid: "https://orcid.org/0009-0002-3449-817X"
+    - family-names: Sood
+      given-names: Ashima
+      affiliation: Ulster University
+    - family-names: Sharma
+      given-names: Sahil
+      affiliation: Ulster University
+      orcid: "https://orcid.org/0000-0002-3187-4929"
+    - family-names: Kanwar
+      given-names: Kushal
+      affiliation: Jaypee University of Information Technology
+      orcid: "https://orcid.org/0000-0002-4822-7795"
