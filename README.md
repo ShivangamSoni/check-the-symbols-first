@@ -1,6 +1,9 @@
 # Check the Symbols First: Affect Rules and Label Validity in Meme Benchmarks
 
-Code, rules and results of an anonymous conference submission. Anonymous for review.
+Code, rules and results of the paper
+
+> Shivangam Soni, Ashima Sood, Sahil Sharma and Kushal Kanwar. *Check the Symbols First: Affect Rules and Label
+> Validity in Meme Benchmarks.* Special Session on Emotions and Affective Agents (EAA 2027), ICAART 2027.
 
 The paper asks whether rules over affect that recognisers read from a meme's picture and caption help a meme
 classifier. Before rules are added, it checks whether the labels follow that affect.
@@ -114,13 +117,37 @@ hardware and library versions differ.
 
 ## Names used in the code
 
-`E1` text only, `E2` image only, `E3` fusion, `E4` label-dependency layer, `E5` predicates as input, `E6` label-label
-rules, `E7` grounded rules with strict filters, `E7r` grounded rules with relaxed filters, `E8r` = E5 with relaxed
-rules, `E9r` = E4 with relaxed rules, `R1` and `R1r` rule-only model with strict and relaxed filters. `F1` label-label
-rules, `F2` strict grounded rules, `F2r` relaxed grounded rules, `F3` mismatch rules. `P1` is the first re-annotation
-and `A6` is the MET-Meme re-annotation.
+- `E1` text only
+- `E2` image only
+- `E3` fusion
+- `E4` label-dependency layer
+- `E5` predicates as input
+- `E6` label-label rules
+- `E7` grounded rules with strict filters
+- `E7r` grounded rules with relaxed filters
+- `E8r` = E5 with relaxed rules
+- `E9r` = E4 with relaxed rules
+- `R1` and `R1r` rule-only model with strict and relaxed filters
+- `F1` label-label rules
+- `F2` strict grounded rules
+- `F2r` relaxed grounded rules
+- `F3` mismatch rules
+- `P1` is the first re-annotation
+- `A6` is the MET-Meme re-annotation.
+
+## Citation
+
+```bibtex
+@inproceedings{soni2027check,
+  author    = {Soni, Shivangam and Sood, Ashima and Sharma, Sahil and Kanwar, Kushal},
+  title     = {Check the Symbols First: Affect Rules and Label Validity in Meme Benchmarks},
+  booktitle = {Proceedings of the 19th International Conference on Agents and Artificial Intelligence (ICAART 2027)},
+  note      = {Special Session on Emotions and Affective Agents (EAA 2027). To appear},
+  year      = {2027}
+}
+```
 
 ## Licence
 
-No licence is given during review. The authors will add one after review. Each dataset and model keeps its own
-licence.
+The code is under the MIT licence (see `LICENSE`). The rules and result files come from the datasets, so the terms of
+the datasets also apply to them. Each dataset and model keeps its own licence.
